@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "meranaw-tokenizer"
+version = "0.1.4"
+authors = [
+  { name="Jamail M. Cali", email="cali.jm099@s.msumain.edu.ph" },
+]
+description = "A Meranaw tokenizer library trained specifically on translated religious texts (Bible and Quran)."
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = [
+    "sentencepiece>=0.1.99",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/MantokKa/meranaw-tokenizer"
+"Bug Tracker" = "https://github.com/MantokKa/meranaw-tokenizer/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/meranaw_tokenizer"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src/meranaw_tokenizer",
+]
